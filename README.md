@@ -82,6 +82,8 @@ Results-driven Senior Cloud & DevOps Engineer with **12+ years of experience** i
 ### Senior Linux / DevOps Technical Consultant
 **Rubikal** | June 2021 – Present | Remote
 
+*Rubikal is a software outsourcing company. Through it I work embedded in client teams across multiple projects, including **Multilogin**, **Endless Studios**, **Opinov8**, and others.*
+
 - Architected and delivered end-to-end cloud automation solutions across **AWS, Azure, GCP, Oracle Cloud, and Huawei Cloud**, enabling clients to adopt Infrastructure-as-Code (IaC) practices at scale using Terraform and Ansible.
 - Implemented robust **CI/CD pipelines** with a security-first mindset, reducing deployment cycle times and improving release reliability for multiple enterprise clients.
 - Provided expert-level technical consultation and architectural guidance to resolve complex infrastructure challenges across multi-cloud environments.
