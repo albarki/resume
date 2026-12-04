@@ -1,5 +1,5 @@
 # Ibrahim Mohamed Albarki
-**Cairo, Egypt** | (+20) 106-008-9048 | ibrahim.albarki@gmail.com  
+**Cairo, Egypt** | [LinkedIn](https://www.linkedin.com/in/ibrahimalbarki/) | [GitHub](https://github.com/albarki)  
 Open to Remote Opportunities
 
 ---
@@ -31,6 +31,20 @@ Results-driven Senior Cloud & DevOps Engineer with **12+ years of experience** i
 - Azure AKS (Azure Kubernetes Service)
 - Red Hat OpenShift
 - Docker, Podman
+
+**Cloud Native (CNCF) Ecosystem**
+- App definition & packaging: Helm, Kustomize, cdk8s, Carvel (ytt, kapp, kbld), Cloud Native Buildpacks
+- GitOps & delivery: Argo CD, Flux, Argo Rollouts, Flagger, Argo Workflows, Tekton
+- Platform engineering / IDP: Crossplane, KubeVela, Cluster API, Backstage
+- Policy & governance: Kyverno, OPA Gatekeeper, Kubernetes ValidatingAdmissionPolicy, Kubewarden, Cloud Custodian
+- Runtime security & scanning: Falco, KubeArmor, Kubescape, Snyk
+- Supply chain: Sigstore (cosign), Notary, Harbor, Dragonfly
+- Secrets: External Secrets Operator, Secrets Store CSI Driver, SOPS, Teller
+- Identity & access: Keycloak, OpenFGA, SPIFFE/SPIRE, cert-manager
+- Networking & service mesh: Cilium, Istio, Linkerd, Contour, Emissary-ingress, NGINX Ingress
+- Observability: OpenTelemetry, Jaeger, Zipkin, Pixie, Inspektor Gadget, Fluentd, Logging Operator
+- Databases on Kubernetes: SchemaHero, Liquibase
+- Developer experience: DevSpace, Devfile, Telepresence, Headlamp
 
 **Monitoring & Logging**
 - Prometheus, Alertmanager
